@@ -1,0 +1,59 @@
+{
+  "name": "gitmind-ai",
+  "version": "1.0.0",
+  "description": "Git Mind AI - Visualize Git History as Thought Maps and Architecture Decision Trees",
+  "keywords": [
+    "git-mind",
+    "git-visualization",
+    "thinking-maps",
+    "architecture-decisions",
+    "technical-debt",
+    "git-history"
+  ],
+  "author": "GitMind-AI Contributors",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gitmind-ai/gitmind-ai.git"
+  },
+  "homepage": "https://github.com/gitmind-ai/gitmind-ai#readme",
+  "bugs": {
+    "url": "https://github.com/gitmind-ai/gitmind-ai/issues"
+  },
+  "bin": {
+    "gitmind-ai": "./cli/index.js"
+  },
+  "files": [
+    "cli",
+    "packages",
+    "templates"
+  ],
+  "main": "cli/index.js",
+  "scripts": {
+    "start": "node cli/index.js",
+    "dev": "node cli/index.js --dev",
+    "test": "node test/run-tests.js",
+    "audit": "node scripts/audit.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.0",
+    "better-sqlite3": "^9.4.0",
+    "fastify": "^5.12.5",
+    "cors": "^2.8.5",
+    "dotenv": "^16.0.0",
+    "minimist": "^1.2.8",
+    "commander": "^12.0.0",
+    "diff": "^5.2.0",
+    "markdown-it": ">=14.3.3",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "nodemon": "^3.0.0",
+    "eslint": "^9.0.0",
+    "prettier": "^3.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

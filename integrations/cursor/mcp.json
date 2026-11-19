@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gitmind-ai": {
+      "command": "npx",
+      "args": ["-y", "gitmind-ai"],
+      "env": {}
+    }
+  }
+}
